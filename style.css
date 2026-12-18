@@ -1,0 +1,116 @@
+/* Design repris de la page de profil de Boris (Le Wagon) */
+
+body {
+  margin: 0;
+  padding: 38px 16px;
+  background: #f7f8fc;
+  color: #5c6080;
+  font-family: "Lora", Georgia, serif;
+  font-size: 17px;
+  line-height: 1.35;
+}
+
+/* Les cartes blanches */
+.card {
+  box-sizing: border-box;
+  max-width: 660px;
+  margin: 0 auto 20px;
+  padding: 54px 60px;
+  background: #ffffff;
+  border-radius: 4px;
+  box-shadow: 0 8px 24px rgba(30, 40, 90, 0.08);
+  text-align: center;
+}
+
+.card-header {
+  padding-top: 56px;
+  padding-bottom: 24px;
+}
+
+h1,
+h2 {
+  margin-top: 0;
+  font-family: "Roboto", Helvetica, Arial, sans-serif;
+}
+
+h1 {
+  margin-bottom: 20px;
+  color: #535a78;
+  font-size: 32px;
+  font-weight: 700;
+}
+
+h2 {
+  margin-bottom: 12px;
+  color: #7fd18f;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+p {
+  margin: 0 0 24px;
+}
+
+.card p:last-child {
+  margin-bottom: 0;
+}
+
+strong {
+  font-weight: normal;
+}
+
+/* Photo ronde */
+.avatar {
+  display: block;
+  width: 94px;
+  height: 94px;
+  margin: 0 auto 18px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* Bouton violet */
+.btn {
+  display: inline-block;
+  padding: 14px 20px;
+  background: #6b73e5;
+  color: #ffffff;
+  border-radius: 4px;
+  font-family: "Roboto", Helvetica, Arial, sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 0.2s;
+}
+
+.btn:hover {
+  background: #5961d8;
+}
+
+/* Icônes des réseaux sociaux */
+.social {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.social li {
+  display: inline-block;
+  margin: 0 8px;
+}
+
+.social a {
+  color: #e2e2e2;
+  font-size: 46px;
+  transition: color 0.2s;
+}
+
+.social a:hover {
+  color: #7fd18f;
+}
+
+@media (max-width: 600px) {
+  .card {
+    padding: 40px 24px;
+  }
+}
